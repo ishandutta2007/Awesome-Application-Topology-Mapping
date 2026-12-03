@@ -140,18 +140,12 @@ A curated list of the best open-source application topology mapping software, li
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Dynatrace Smartscape](https://dynatrace.com) - Real-time, continuously updated full-stack topology mapping engine that automatically discovers all dependencies across applications, microservices, processes, hosts, and cloud infrastructure.
-
-* [Datadog Service Map](https://datadoghq.com) - Automatically generated visual map of application architecture derived from APM distributed traces, displaying service dependencies, latency, and error bottlenecks.
-
-* [New Relic Maps & Service Architecture](https://newrelic.com) - Interactive topology visualization correlating upstream and downstream service dependencies, infrastructure health, and golden signals in real time.
-
-* [Cisco AppDynamics Flow Maps](https://appdynamics.com) - Automated application topology mapping visualizing business transaction flows across distributed tiers, databases, and third-party APIs.
-
-* [IBM Instana Application Perspectives](https://ibm.com) - Automated real-time dependency discovery and dynamic topology mapping updating every second as containers and microservices scale.
-
-* [Spotify Backstage (Managed / Roadie / Cortex)](https://roadie.io) - Managed SaaS Internal Developer Portals built on Backstage offering automated microservice dependency catalogs, scorecards, and ownership mapping.
-
-* [IcePanel](https://icepanel.io) - Collaborative C4 model diagramming and software architecture tool enabling engineering teams to map interactive, zoomable system topologies synced with code.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [IBM Instana Application Perspectives](https://ibm.com) | Automated real-time dependency discovery and dynamic topology mapping updating every second as containers and microservices scale. | **$0.04/MVS-hour** (pay-per-use SaaS) or **$23.10/MVS/mo** (SaaS bundled) | **14–30 day free trial** (full-featured agent trial) + instant interactive sandbox demo; no permanent free tier. | **~$68B–$70B** annual revenue (~$230B market cap, IBM) |
+| [Cisco AppDynamics Flow Maps](https://appdynamics.com) | Automated application topology mapping visualizing business transaction flows across distributed tiers, databases, and third-party APIs. | **$6/CPU core/mo** (Infrastructure) / **$33/CPU core/mo** (Premium APM, billed annually) | **14–30 day free trial** (full-stack APM & topology evaluation; restricted retention & enterprise modules); no permanent free tier. | **$3.7B** acquisition valuation (part of Cisco) |
+| [Datadog Service Map](https://datadoghq.com) | Automatically generated visual map of application architecture derived from APM distributed traces, displaying service dependencies, latency, and error bottlenecks. | **$31–$36/APM host/mo** (billed annually; includes 150 GB ingested & 1M indexed spans/host/mo) | **Free tier for Infrastructure only** (up to 5 hosts, 1-day metric retention); **no free tier for APM/Service Map** (14-day free trial available). | **~$4.3B–$4.4B** TTM revenue (~$60B–$63B market cap) |
+| [Dynatrace Smartscape](https://dynatrace.com) | Real-time, continuously updated full-stack topology mapping engine that automatically discovers all dependencies across applications, microservices, processes, hosts, and cloud infrastructure. | **$7/host/mo** (Foundation) / **$29/host/mo** (Infrastructure) / **$58 per 8 GiB host/mo** (Full-Stack) | **15-day free trial** (up to 30 days via cloud marketplaces; capped DDUs, 1-min metric intervals, 30-day post-trial data retention); no permanent free tier. | **~$2.0B–$2.2B** TTM revenue (~$13B–$14B market cap) |
+| [New Relic Maps & Service Architecture](https://newrelic.com) | Interactive topology visualization correlating upstream and downstream service dependencies, infrastructure health, and golden signals in real time. | **$0.40/GB** (Standard/Pro data ingest over 100 GB) | **Free forever:** **100 GB/mo** data ingest, 1 full platform user, unlimited basic users, 500 synthetic checks, 8-day retention. | **~$926M–$1B** annual revenue ($6.5B acquisition valuation) |
+| [Spotify Backstage (Managed / Roadie / Cortex)](https://roadie.io) | Managed SaaS Internal Developer Portals built on Backstage offering automated microservice dependency catalogs, scorecards, and ownership mapping. | **$24/developer/mo** (Teams plan, typically 50-seat minimum; unlimited free viewers) | **Free trial** of hosted Backstage instance with plugins & catalog templates (unlimited catalog entities); no permanent free tier. | **Private** (venture-backed growth-stage startup) |
+| [IcePanel](https://icepanel.io) | Collaborative C4 model diagramming and software architecture tool enabling engineering teams to map interactive, zoomable system topologies synced with code. | **$40/editor/mo** (Growth tier, billed annually) | **Free forever:** 1 editor, unlimited viewers, 100 model objects, unlimited diagrams, 2 tag groups, 1 flow per diagram. | **~$440K+** est. annual revenue (YC W23) |
